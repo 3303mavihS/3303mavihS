@@ -78,6 +78,15 @@ This file holds the text content for `build/index.html`. Keep the structure and 
 > The list row shows a short title and category; the modal shows the full title, description, tech tags, and link. Project images live in `build/images/`.
 
 ### Project 0
+- List title: `JobHunt-OS`
+- Category: `Automation Platform`
+- Modal title: `JobHunt-OS — A Personal Job-Search Operating System`
+- Description: `A personal operating system for the job hunt. Agents continuously discover openings from 7 public sources — LinkedIn's guest search, Greenhouse, Lever, Ashby, Keka, Adzuna, Instahyre — deduplicated atomically, so the same job from three platforms appears once. Rule-based scoring ranks every role 0–100 against your profile with human-readable reasons; Gmail alerts and recruiter replies flow in through n8n, auto-classified and linked to the right application. 369+ applications tracked with full event history — and a hard rule: no logged-in scraping, no auto-submits, nothing sends without approval.`
+- Tags: `Python, FastAPI, Next.js, PostgreSQL, n8n, Docker, Gmail API`
+- Link: `https://github.com/3303mavihS/JobHunt-OS`
+- Image: `images/jobhunt-os.png`
+
+### Project 1
 - List title: `MockMan`
 - Category: `AI Interview Platform`
 - Modal title: `MockMan — Local Mock-Interview Platform`
@@ -86,7 +95,7 @@ This file holds the text content for `build/index.html`. Keep the structure and 
 - Link: `https://github.com/3303mavihS/Mockman`
 - Image: `images/mockman.png`
 
-### Project 1
+### Project 2
 - List title: `Orderbook Depth 3D Visualizer`
 - Category: `Web Application`
 - Modal title: `Real-Time Orderbook Depth 3D Visualizer`
@@ -95,7 +104,7 @@ This file holds the text content for `build/index.html`. Keep the structure and 
 - Link: `https://3d-orderbook.netlify.app/`
 - Image: `images/orderbook.png`
 
-### Project 2
+### Project 3
 - List title: `Genomic Portal`
 - Category: `Research Web Application`
 - Modal title: `Genetic Information Visualization & Retrieval Portal`
@@ -104,7 +113,7 @@ This file holds the text content for `build/index.html`. Keep the structure and 
 - Link: `Currently available to univeristy network`
 - Image: `images/genetic-portal.png`
 
-### Project 3
+### Project 4
 - List title: `LocalVibe`
 - Category: `Web Application`
 - Modal title: `LocalVibe — Location-Based Social Discovery`
@@ -112,15 +121,6 @@ This file holds the text content for `build/index.html`. Keep the structure and 
 - Tags: `React, Redux Toolkit, Node.js, Express.js, MongoDB, REST APIs, JWT, GridFS, React Leaflet`
 - Link: `https://localvibe.netlify.app/`
 - Image: `images/localvibe.png`
-
-### Project 4
-- List title: `JobHunt-OS`
-- Category: `Automation Platform`
-- Modal title: `JobHunt-OS — A Personal Job-Search Operating System`
-- Description: `A personal operating system for the job hunt. Agents continuously discover openings from 7 public sources — LinkedIn's guest search, Greenhouse, Lever, Ashby, Keka, Adzuna, Instahyre — deduplicated atomically, so the same job from three platforms appears once. Rule-based scoring ranks every role 0–100 against your profile with human-readable reasons; Gmail alerts and recruiter replies flow in through n8n, auto-classified and linked to the right application. 369+ applications tracked with full event history — and a hard rule: no logged-in scraping, no auto-submits, nothing sends without approval.`
-- Tags: `Python, FastAPI, Next.js, PostgreSQL, n8n, Docker, Gmail API`
-- Link: `https://github.com/3303mavihS/JobHunt-OS`
-- Image: `images/jobhunt-os.png`
 
 ### Project 5
 - List title: `Remote FileBox`

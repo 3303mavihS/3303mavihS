@@ -545,12 +545,12 @@
         var ZONES = [
             [".hero",       "wave",  1.00, 0.02, "I'm the Filer. I keep these files."],
             ["#about",      "think", 1.00, 0.10, "Hmm. Strong alibi."],
-            ["#record",     "point", 1.00, 0.32, "Four assignments. All verified."],
-            ["#chapter-01", "point", 1.00, 0.12, "Exhibit A — he grills you gently."],
-            ["#chapter-02", "point", 1.00, 0.42, "Exhibit B — mind the depth."],
-            ["#chapter-03", "point", 1.00, 0.18, "Exhibit C — three million base pairs, browsable."],
-            ["#chapter-04", "point", 1.00, 0.38, "Exhibit D — find the good cafés."],
-            ["#chapter-05", "point", 1.00, 0.15, "Exhibit E — the hunt, automated."],
+            ["#record",     "point", 1.00, 0.32, "Five assignments. All verified."],
+            ["#chapter-01", "point", 1.00, 0.12, "Exhibit A — the hunt, automated."],
+            ["#chapter-02", "point", 1.00, 0.42, "Exhibit B — he grills you gently."],
+            ["#chapter-03", "point", 1.00, 0.18, "Exhibit C — mind the depth."],
+            ["#chapter-04", "point", 1.00, 0.38, "Exhibit D — three million base pairs, browsable."],
+            ["#chapter-05", "point", 1.00, 0.15, "Exhibit E — find the good cafés."],
             ["#case-index", "idle",  1.00, 0.06, "Four more in the drawer."],
             ["#contact",    "cheer", 1.00, 0.10, null]  /* big finale — lines rotate, stays right */
         ];
