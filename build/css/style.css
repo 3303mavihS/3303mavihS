@@ -473,6 +473,7 @@ button.entry:hover .entry__role { color: var(--blue); }
 .chapter--02 { --ch-bg: #F2C14E; --ch-acc: #8A5A00; }
 .chapter--03 { --ch-bg: #ACC9B8; --ch-acc: #1F5C3D; }
 .chapter--04 { --ch-bg: #F0A58A; --ch-acc: #A84420; }
+.chapter--05 { --ch-bg: #171410; --ch-acc: #F2B84B; --ch-ink: var(--paper); }
 
 .chapter { background: var(--ch-bg, var(--paper)); color: var(--ch-ink, var(--ink)); }
 
@@ -487,15 +488,15 @@ button.entry:hover .entry__role { color: var(--blue); }
     mix-blend-mode: overlay;
     opacity: 0.5;
 }
-.chapter--01 .chapter__stage::before { mix-blend-mode: soft-light; opacity: 0.45; }
+.chapter--01 .chapter__stage::before, .chapter--05 .chapter__stage::before { mix-blend-mode: soft-light; opacity: 0.45; }
 
-/* dark chapter adjustments (№ 01) */
-.chapter--01 .px { color: rgba(251, 250, 244, 0.65); }
-.chapter--01 .dither::before {
+/* dark chapter adjustments (№ 01, № 05) */
+.chapter--01 .px, .chapter--05 .px { color: rgba(251, 250, 244, 0.65); }
+.chapter--01 .dither::before, .chapter--05 .dither::before {
     background: conic-gradient(var(--dither-lt) 25%, transparent 0 50%, var(--dither-lt) 0 75%, transparent 0) 0 0 / 4px 4px;
 }
-.chapter--01 .beat .bubble { background: var(--paper); color: var(--ink); }
-.chapter--01 .beat .bubble .hl { color: var(--blue); }
+.chapter--01 .beat .bubble, .chapter--05 .beat .bubble { background: var(--paper); color: var(--ink); }
+.chapter--01 .beat .bubble .hl, .chapter--05 .beat .bubble .hl { color: var(--blue); }
 .chapter__watermark {
     position: absolute; right: 0; bottom: 2%;
     font-family: var(--font-px);

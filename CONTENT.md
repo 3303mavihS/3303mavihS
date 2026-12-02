@@ -73,7 +73,7 @@ This file holds the text content for `build/index.html`. Keep the structure and 
 2. Period: `2017 — 2020` | Degree: `B.Com (Honours)` | Institute: `University of Delhi`
 3. Period: `2017 — 2018` | Degree: `Diploma in Computer Applications` | Institute: `AIITA`
 
-## 6. Works (6 projects)
+## 6. Works (7 projects)
 
 > The list row shows a short title and category; the modal shows the full title, description, tech tags, and link. Project images live in `build/images/`.
 
@@ -114,6 +114,15 @@ This file holds the text content for `build/index.html`. Keep the structure and 
 - Image: `images/localvibe.png`
 
 ### Project 4
+- List title: `JobHunt-OS`
+- Category: `Automation Platform`
+- Modal title: `JobHunt-OS — A Personal Job-Search Operating System`
+- Description: `A personal operating system for the job hunt. Agents continuously discover openings from 7 public sources — LinkedIn's guest search, Greenhouse, Lever, Ashby, Keka, Adzuna, Instahyre — deduplicated atomically, so the same job from three platforms appears once. Rule-based scoring ranks every role 0–100 against your profile with human-readable reasons; Gmail alerts and recruiter replies flow in through n8n, auto-classified and linked to the right application. 369+ applications tracked with full event history — and a hard rule: no logged-in scraping, no auto-submits, nothing sends without approval.`
+- Tags: `Python, FastAPI, Next.js, PostgreSQL, n8n, Docker, Gmail API`
+- Link: `https://github.com/3303mavihS/JobHunt-OS`
+- Image: `images/jobhunt-os.png`
+
+### Project 5
 - List title: `Remote FileBox`
 - Category: `Android Application`
 - Modal title: `Remote FileBox`
@@ -122,7 +131,7 @@ This file holds the text content for `build/index.html`. Keep the structure and 
 - Link: `https://github.com/3303mavihS/RemoteFileBox`
 - Image: `images/remote-filebox.png`
 
-### Project 5
+### Project 6
 - List title: `I'm Bored`
 - Category: `Android Application`
 - Modal title: `I'm Bored — Activity Discovery`

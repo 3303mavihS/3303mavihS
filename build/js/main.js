@@ -550,6 +550,7 @@
             ["#chapter-02", "point", 1.00, 0.42, "Exhibit B — mind the depth."],
             ["#chapter-03", "point", 1.00, 0.18, "Exhibit C — three million base pairs, browsable."],
             ["#chapter-04", "point", 1.00, 0.38, "Exhibit D — find the good cafés."],
+            ["#chapter-05", "point", 1.00, 0.15, "Exhibit E — the hunt, automated."],
             ["#case-index", "idle",  1.00, 0.06, "Four more in the drawer."],
             ["#contact",    "cheer", 1.00, 0.10, null]  /* big finale — lines rotate, stays right */
         ];

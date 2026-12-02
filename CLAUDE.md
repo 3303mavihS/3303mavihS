@@ -20,7 +20,7 @@ cd build && python3 -m http.server 8080
 
 ## Architecture (`build/`)
 
-- `index.html` — single-page site: preloader, header, hero, tape marquee, about (+ skills inventory), record (experience/education), casebook (4 pinned colored chapters + 4-row case index), contact (giant email, no form), footer (CASE CLOSED cover + security tape + bottom bar), plus modals (8 case files, 4 logbook entries, resume viewer, owner console), the mascot layer, and the annotator bubble
+- `index.html` — single-page site: preloader, header, hero, tape marquee, about (+ skills inventory), record (experience/education), casebook (5 pinned colored chapters + 4-row case index), contact (giant email, no form), footer (CASE CLOSED cover + security tape + bottom bar), plus modals (9 case files, 4 logbook entries, resume viewer, owner console), the mascot layer, and the annotator bubble
 - `css/style.css` — all styles; TOC at top. Flat fills + patterns only (dither checker, crumpled-paper SVG turbulence, stepped bands) — no smooth gradients
 - `js/resume.config.js` — resume URLs + WhatsApp number + message (loads before `main.js`)
 - `js/main.js` — dependency-free vanilla JS modules: `Preloader`, `Smooth`, `Tape`, `Reveals`, `Words`, `Dossiers`, `Preview`, `Modals`, `Copy`, `Resume`, `Annotator`, `Mascot`, `Nav`, `EasterEggs`, `Tick`
